@@ -1,7 +1,7 @@
 # Introduction
 Le but du labo consiste à mettre en place une machine virtuelle Windows Server et préparer notre Active Directory.
 
-# Configuration
+# Mise en place de la machine virtuelle 
 
 
 
@@ -111,3 +111,6 @@ Ensuite le système d’exploitation est configuré et il suffit qu’il s’ins
 [![Image](https://i.goopics.net/z4igdi.png)](https://goopics.net/i/z4igdi)
 
 </details>
+
+
+# Configuration de la machine virtuelle (pour labo suivant)
