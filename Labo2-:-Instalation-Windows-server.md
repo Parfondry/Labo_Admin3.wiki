@@ -15,8 +15,15 @@ Le but du labo consiste à mettre en place une machine virtuelle Windows Server 
 </details>
 
 <details>
-<summary>Une fois connecté, on arrive sur la page d'accueil d'ESXI client: </summary></br>
+<summary>2. Une fois connecté, on arrive sur la page d'accueil d'ESXI client: </summary></br>
 
 [![Image](https://i.goopics.net/cngjst.png)](https://goopics.net/i/cngjst)
+
+</details>
+
+<details>
+<summary>3. On change l'adresse ip statique : </summary></br>
+
+[![Image](https://i.goopics.net/v0hgqu.png)](https://goopics.net/i/v0hgqu)
 
 </details>
