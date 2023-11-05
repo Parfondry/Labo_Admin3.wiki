@@ -40,6 +40,10 @@ On accède à l’interface esxi en mettant l’adresse statique configurée:
 <details>
 <summary>3. Démarrer le service TSM-SSH: </summary></br>
 
+On active le service ssh pour pouvoir se connecter avec une console en ssh
+
+Manage → Service → Sélectionner le service TSM-SSH → Start
+
 [![Image](https://i.goopics.net/9xle09.png)](https://goopics.net/i/9xle09)
 
 </details>
@@ -54,6 +58,8 @@ On accède à l’interface esxi en mettant l’adresse statique configurée:
 <details>
 <summary>5. Changement Hostname et iqn : </summary></br>
 
+Le hostname dans notre cas est 3TL1-8
+
 [![Image](https://i.goopics.net/7gpe9k.png)](https://goopics.net/i/7gpe9k)
 
 </details>
@@ -61,12 +67,16 @@ On accède à l’interface esxi en mettant l’adresse statique configurée:
 <details>
 <summary>6. Modification ID Vlan : </summary></br>
 
+Menu Networking → Port groups → Sélectionner VMs → Edit settings → VLAN ID
+
 [![Image](https://i.goopics.net/4wxtj3.png)](https://goopics.net/i/4wxtj3)
 
 </details>
 
 <details>
 <summary>7. Configuration du VMKernel : </summary></br>
+
+Menu Networking → VMkernel NICs → Sélectionner celui qui correspond au port group SAN → Edit settings → IPv4 settings → Address
 
 [![Image](https://i.goopics.net/552a8s.png)](https://goopics.net/i/552a8s)
 
@@ -82,9 +92,17 @@ On accède à l’interface esxi en mettant l’adresse statique configurée:
 <details>
 <summary>9. Création VM windows Server : </summary></br>
 
+Menu virtual machines → Create / Register VM
+
+C’est ici qu’on peut créer une nouvelle machine virtuelle. Il est important de lui donner un nom correct ainsi que de choisir le système d’exploitation et sa version.
+
 [![Image](https://i.goopics.net/3nea61.png)](https://goopics.net/i/3nea61)
 
+C’est également ici qu’on l’on configure les ressources que l’on alloue à cette vm, c’est-à-dire le nombre de coeurs, de mémoire vive etc.
+
 [![Image](https://i.goopics.net/9uugqd.png)](https://goopics.net/i/9uugqd)
+
+Ensuite le système d’exploitation est configuré et il suffit qu’il s’installe.
 
 [![Image](https://i.goopics.net/ygx55y.png)](https://goopics.net/i/ygx55y)
 
