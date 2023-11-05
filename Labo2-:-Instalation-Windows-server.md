@@ -5,5 +5,5 @@ Le but du labo consiste à mettre en place une machine virtuelle Windows Server 
 
 <details>
 <summary>1.</summary></br>
-[Image](https://goopics.net/i/d8b2fc)
+(https://i.goopics.net/d8b2fc.png)
 </details>
