@@ -147,7 +147,7 @@ Et de nouveau notre nom de groupe:
 
 Une fois que tout cela est fait, il faut redémarrer le serveur windows pour finaliser la configuration
 
-Quand on tape la commande 'dcdiag' en console, on peut vérifier et tester la configuration du serveur windows:
+Quand on tape la commande 'dcdiag' en console, on peut ainsi tester la configuration du serveur windows:
 
 ![image](https://github.com/Parfondry/Labo_Admin3/assets/94972132/1561034c-0439-4a95-932f-53f8b4488023)
 
