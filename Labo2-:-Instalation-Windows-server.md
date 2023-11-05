@@ -6,7 +6,7 @@ Le but du labo consiste à mettre en place une machine virtuelle Windows Server 
 
 
 <details>
-<summary>1. Connexion à Proxmox et à la VM</summary></br>
+<summary>1. Connexion à Proxmox et à la VM : </summary></br>
 
 ![Image](https://i.goopics.net/d8b2fc.png)
 
@@ -15,7 +15,7 @@ Le but du labo consiste à mettre en place une machine virtuelle Windows Server 
 </details>
 
 <details>
-<summary>Une fois connecté, on arrive sur la page d'accueil d'ESXI client</summary></br>
+<summary>Une fois connecté, on arrive sur la page d'accueil d'ESXI client: </summary></br>
 
 [![Image](https://i.goopics.net/cngjst.png)](https://goopics.net/i/cngjst)
 
