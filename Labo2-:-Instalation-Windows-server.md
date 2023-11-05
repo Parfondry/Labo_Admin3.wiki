@@ -34,3 +34,31 @@ Le but du labo consiste à mettre en place une machine virtuelle Windows Server 
 [![Image](https://i.goopics.net/9xle09.png)](https://goopics.net/i/9xle09)
 
 </details>
+
+<details>
+<summary>5. Connexion en ssh sur l'hote ESX : </summary></br>
+
+[![Image](https://i.goopics.net/76rhgk.png)](https://goopics.net/i/76rhgk)
+
+</details>
+
+<details>
+<summary>6. Changement Hostname et iqn : </summary></br>
+
+[![Image](https://i.goopics.net/7gpe9k.png)](https://goopics.net/i/7gpe9k)
+
+</details>
+
+<details>
+<summary>7. Modification ID Vlan : </summary></br>
+
+[![Image](https://i.goopics.net/4wxtj3.png)](https://goopics.net/i/4wxtj3)
+
+</details>
+
+<details>
+<summary>8. Configuration du VMKernel : </summary></br>
+
+[![Image](https://i.goopics.net/552a8s.png)](https://goopics.net/i/552a8s)
+
+</details>
