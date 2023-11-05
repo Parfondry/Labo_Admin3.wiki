@@ -13,3 +13,10 @@ Le but du labo consiste à mettre en place une machine virtuelle Windows Server 
 [![Image](https://i.goopics.net/vin64w.png)](https://goopics.net/i/vin64w)
 
 </details>
+
+<details>
+<summary>Une fois connecté, on arrive sur la page d'accueil d'ESXI client</summary></br>
+
+[![Image](https://i.goopics.net/cngjst.png)](https://goopics.net/i/cngjst)
+
+</details>
