@@ -27,3 +27,10 @@ Le but du labo consiste à mettre en place une machine virtuelle Windows Server 
 [![Image](https://i.goopics.net/v0hgqu.png)](https://goopics.net/i/v0hgqu)
 
 </details>
+
+<details>
+<summary>4. Démarrer le service TSM-SSH: </summary></br>
+
+[![Image](https://i.goopics.net/9xle09.png)](https://goopics.net/i/9xle09)
+
+</details>
