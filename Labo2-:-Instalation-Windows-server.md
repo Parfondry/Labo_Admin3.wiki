@@ -1,5 +1,5 @@
 # Introduction
-Le but du labo consiste à mettre en place une machine virtuelle Windows Server et préparer la future instalation d'un Active Directory (labo3).
+Le but du labo consiste à mettre en place une machine virtuelle Windows Server et préparer notre Active Directory.
 
 # Configuration
 
