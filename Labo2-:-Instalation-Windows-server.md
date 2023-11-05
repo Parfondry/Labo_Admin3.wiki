@@ -62,3 +62,19 @@ Le but du labo consiste à mettre en place une machine virtuelle Windows Server 
 [![Image](https://i.goopics.net/552a8s.png)](https://goopics.net/i/552a8s)
 
 </details>
+
+<details>
+<summary>9. Création datastore sur le TrueNas : </summary></br>
+
+[![Image](https://i.goopics.net/co3prv.png)](https://goopics.net/i/co3prv)
+
+</details>
+
+<details>
+<summary>10. Création VM windows Server : </summary></br>
+
+[![Image](https://i.goopics.net/3nea61.png)](https://goopics.net/i/3nea61)
+
+[![Image](https://i.goopics.net/9uugqd.png)](https://goopics.net/i/9uugqd)
+
+</details>
