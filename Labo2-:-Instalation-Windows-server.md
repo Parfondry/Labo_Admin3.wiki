@@ -14,64 +14,62 @@ Le but du labo consiste à mettre en place une machine virtuelle Windows Server 
 
 </details>
 
-<details>
-<summary>2. Une fois connecté, on arrive sur la page d'accueil d'ESXI client: </summary></br>
+ Une fois connecté, on arrive sur la page d'accueil d'ESXI client: 
 
 [![Image](https://i.goopics.net/cngjst.png)](https://goopics.net/i/cngjst)
 
-</details>
 
 <details>
-<summary>3. On change l'adresse ip statique : </summary></br>
+<summary>2. On change l'adresse ip statique : </summary></br>
 
 [![Image](https://i.goopics.net/v0hgqu.png)](https://goopics.net/i/v0hgqu)
 
 </details>
 
 <details>
-<summary>4. Démarrer le service TSM-SSH: </summary></br>
+<summary>3. Démarrer le service TSM-SSH: </summary></br>
 
 [![Image](https://i.goopics.net/9xle09.png)](https://goopics.net/i/9xle09)
 
 </details>
 
 <details>
-<summary>5. Connexion en ssh sur l'hote ESX : </summary></br>
+<summary>4. Connexion en ssh sur l'hote ESX : </summary></br>
 
 [![Image](https://i.goopics.net/76rhgk.png)](https://goopics.net/i/76rhgk)
 
 </details>
 
 <details>
-<summary>6. Changement Hostname et iqn : </summary></br>
+<summary>5. Changement Hostname et iqn : </summary></br>
 
 [![Image](https://i.goopics.net/7gpe9k.png)](https://goopics.net/i/7gpe9k)
 
 </details>
 
 <details>
-<summary>7. Modification ID Vlan : </summary></br>
+<summary>6. Modification ID Vlan : </summary></br>
 
 [![Image](https://i.goopics.net/4wxtj3.png)](https://goopics.net/i/4wxtj3)
 
 </details>
 
 <details>
-<summary>8. Configuration du VMKernel : </summary></br>
+<summary>7. Configuration du VMKernel : </summary></br>
 
 [![Image](https://i.goopics.net/552a8s.png)](https://goopics.net/i/552a8s)
 
 </details>
 
 <details>
-<summary>9. Création datastore sur le TrueNas : </summary></br>
+<summary>8. Création datastore sur le TrueNas : </summary></br>
 
 [![Image](https://i.goopics.net/co3prv.png)](https://goopics.net/i/co3prv)
 
 </details>
 
 <details>
-<summary>10. Création VM windows Server : </summary></br>
+<summary>9. Création VM windows Server : </summary></br>
 
 [![Image](https://i.goopics.net/3nea61.png)](https://goopics.net/i/3nea61)
 
