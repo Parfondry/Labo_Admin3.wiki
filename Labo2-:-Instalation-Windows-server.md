@@ -114,3 +114,33 @@ Ensuite le système d’exploitation est configuré et il suffit qu’il s’ins
 
 
 # Configuration de la machine virtuelle (pour labo suivant)
+
+Maintenant que le serveur windows est installé et lancé, on peut ouvrir Server Manager pour configurer notre serveur:
+
+![image](https://github.com/Parfondry/Labo_Admin3/assets/94972132/055ab10e-9baf-400b-99f9-a58251ead96d)
+
+On clique sur 'add roles and features' pour ajouter des fonctionnalités à notre serveur.
+
+Nous ajoutons ici les rôles suivants:
+- Active Directory Domain Service
+- DNS
+- DHCP
+- File Sharing
+
+Il faut ensuite promouvoir le serveur en tant que Domain Controller:
+
+![image](https://github.com/Parfondry/Labo_Admin3/assets/94972132/297add41-0854-4a08-b9b9-2e9632c804d7)
+
+Nous avons nommé notre domain name selon les conventions de nommage du cours:
+
+![image](https://github.com/Parfondry/Labo_Admin3/assets/94972132/e0331e08-27b0-4282-b35b-a452430f533c)
+
+Mis un mot de passe:
+
+![image](https://github.com/Parfondry/Labo_Admin3/assets/94972132/8bce8f76-e619-4e65-a8fb-ed38248f73f8)
+
+Et de nouveau notre nom de groupe:
+
+![image](https://github.com/Parfondry/Labo_Admin3/assets/94972132/b7a60a09-204f-4ab3-be63-f610d028a80a)
+
+![image](https://github.com/Parfondry/Labo_Admin3/assets/94972132/1b42640f-1d10-4ccb-b9c8-416b0f1d7099)
