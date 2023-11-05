@@ -144,3 +144,13 @@ Et de nouveau notre nom de groupe:
 ![image](https://github.com/Parfondry/Labo_Admin3/assets/94972132/b7a60a09-204f-4ab3-be63-f610d028a80a)
 
 ![image](https://github.com/Parfondry/Labo_Admin3/assets/94972132/1b42640f-1d10-4ccb-b9c8-416b0f1d7099)
+
+Une fois que tout cela est fait, il faut redémarrer le serveur windows pour finaliser la configuration
+
+Quand on tape la commande 'dcdiag' en console, on peut vérifier et tester la configuration du serveur windows:
+
+![image](https://github.com/Parfondry/Labo_Admin3/assets/94972132/1561034c-0439-4a95-932f-53f8b4488023)
+
+![image](https://github.com/Parfondry/Labo_Admin3/assets/94972132/fd8c3ce8-43d3-40bd-9471-60211a93eb1a)
+
+![image](https://github.com/Parfondry/Labo_Admin3/assets/94972132/aba7fe07-33e8-4f32-9d20-197afd7b8940)
