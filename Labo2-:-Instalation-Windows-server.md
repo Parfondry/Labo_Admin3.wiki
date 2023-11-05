@@ -8,21 +8,32 @@ Le but du labo consiste à mettre en place une machine virtuelle Windows Server 
 <details>
 <summary>1. Connexion à Proxmox et à la VM : </summary></br>
 
+On se connect a Proxmox via le navigateur web.
+
+Il faut ensuite se connecter avec ses identifiants et choisir le bon realm.
+Attention c’est case sensitive.
+
 ![Image](https://i.goopics.net/d8b2fc.png)
+
+On arrive ensuite sur la page d'accueil de Proxmox.
+
+On peut sélectionner et démarrer notre machine physique via cette interface.
+
+A présent il faut faire configurer une adresse IPv4 statique pour y accéder avec l’interface esxi sur un navigateur web.
+
+Il faut s’authentifier avec les identifiants de la machine pour pouvoir modifier les paramètres.
+
+Configure management Network → IPv4 configuration → IPv4 address
+
+[![Image](https://i.goopics.net/v0hgqu.png)](https://goopics.net/i/v0hgqu)
+
+On accède à l’interface esxi en mettant l’adresse statique configurée:
 
 [![Image](https://i.goopics.net/vin64w.png)](https://goopics.net/i/vin64w)
 
  Une fois connecté, on arrive sur la page d'accueil d'ESXI client: 
 
 [![Image](https://i.goopics.net/cngjst.png)](https://goopics.net/i/cngjst)
-
-</details>
-
-
-<details>
-<summary>2. On change l'adresse ip statique : </summary></br>
-
-[![Image](https://i.goopics.net/v0hgqu.png)](https://goopics.net/i/v0hgqu)
 
 </details>
 
