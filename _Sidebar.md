@@ -2,7 +2,7 @@
 
 0. [Accueil]()
 1. [Labo1]()
-2. [Labo2]()
+2. [Labo2](https://github.com/Parfondry/Labo_Admin3/wiki/Labo2-:-Instalation-Windows-server)
 3. [Labo3]()
 4. [Labo4]()
 5. [Labo5]()
