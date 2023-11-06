@@ -161,14 +161,14 @@ Quand on tape la commande 'dcdiag' en console, on peut ainsi tester la configura
 <details>
 <summary>1. Qu’est ce qu’une Organisational Unit (OU)? A quoi ça sert? : </summary></br>
 
-
+Une Organisational Unit (OU) est une composante d'un annuaire informatique (AD), utilisée pour organiser des objets et des ressources de manière logique. Elle permet de gérer les autorisations, d'appliquer des stratégies de groupe (GPO), de refléter la structure organisationnelle et de simplifier la recherche et la maintenance des ressources informatiques au sein d'une entreprise ou d'une organisation. En résumé, les OUs servent à structurer et à gérer efficacement les données et les ressources au sein d'un système d'annuaire.
 
 </details>
 
 <details>
 <summary>2. Qu’est-ce qu’une GPO? A quoi ça sert? : </summary></br>
 
-
+Une GPO (Group Policy Object) est un outil de gestion essentiel dans les environnements Windows d'entreprise. Elle permet de configurer, contrôler et gérer de manière centralisée les paramètres et les configurations sur de nombreux ordinateurs et utilisateurs. Les GPO servent à définir des politiques de sécurité, gérer des logiciels, personnaliser l'environnement utilisateur, contrôler l'accès aux ressources, automatiser des tâches, et plus encore. Elles garantissent la cohérence et la sécurité du réseau Windows en entreprise.
 
 </details>
 
@@ -177,6 +177,23 @@ Quand on tape la commande 'dcdiag' en console, on peut ainsi tester la configura
 Distribution group? Quels sont les scopes possible d’un Security Group et à quoi
 correspond chaque scope? : </summary></br>
 
+### Security Group  :
 
+**But principal :** Les Security Groups sont principalement utilisés pour gérer les autorisations et les droits d'accès aux ressources. Ils sont utilisés pour contrôler l'accès aux fichiers, dossiers, imprimantes, etc. Les utilisateurs peuvent être ajoutés à un Security Group pour définir quelles ressources ils sont autorisés à utiliser.
+
+**Scope :** Les Security Groups peuvent avoir différents scopes, qui déterminent la portée de leur utilisation. Les scopes possibles sont :
+
+- Domain Local : Restreint aux ressources d'un seul domaine.
+- Global : Peut être utilisé pour gérer des ressources dans plusieurs domaines au sein d'une forêt.
+- Universal : Peut être utilisé pour gérer des ressources dans toutes les forêts de l'environnement Active Directory.
+
+### Distribution Group  :
+
+**But principal :** Les Distribution Groups sont principalement utilisés pour l'envoi de courriels ou la distribution de messages au sein d'un groupe d'utilisateurs. Ils sont couramment utilisés pour envoyer des e-mails à un groupe de personnes sans avoir à spécifier individuellement chaque destinataire.
+
+**Scope :** Les Distribution Groups ont un scope différent des Security Groups. Ils peuvent avoir les scopes suivants :
+
+- Global : Utilisé pour des groupes de distribution dans un seul domaine.
+- Universal : Peut être utilisé pour des groupes de distribution dans plusieurs domaines au sein de la forêt.
 
 </details>
