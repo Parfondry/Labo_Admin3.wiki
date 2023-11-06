@@ -7,7 +7,7 @@ Nom | Pseudo Github |
 --- | ------------- |
 Mickael PARFONDRY | Parfondry |
 Henri HEUNEN |hheunen|
-| |
-| | 
+Thomas Blervaque|ThomasBlervaque |
+Antoine Geonet|he202020 | 
 
 ----
