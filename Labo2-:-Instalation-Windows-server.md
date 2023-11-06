@@ -1,3 +1,5 @@
+Contributeurs : Blervaque Thomas, Geonet Antoine, Parfondry Mickaël
+
 # Introduction
 Le but du labo consiste à mettre en place une machine virtuelle Windows Server et préparer notre Active Directory.
 
