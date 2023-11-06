@@ -154,3 +154,29 @@ Quand on tape la commande 'dcdiag' en console, on peut ainsi tester la configura
 ![image](https://github.com/Parfondry/Labo_Admin3/assets/94972132/fd8c3ce8-43d3-40bd-9471-60211a93eb1a)
 
 ![image](https://github.com/Parfondry/Labo_Admin3/assets/94972132/aba7fe07-33e8-4f32-9d20-197afd7b8940)
+
+
+# Questions : 
+
+<details>
+<summary>1. Qu’est ce qu’une Organisational Unit (OU)? A quoi ça sert? : </summary></br>
+
+
+
+</details>
+
+<details>
+<summary>2. Qu’est-ce qu’une GPO? A quoi ça sert? : </summary></br>
+
+
+
+</details>
+
+<details>
+<summary>3. Dans les User Groups, quelle est la différence entre un Security Group et un
+Distribution group? Quels sont les scopes possible d’un Security Group et à quoi
+correspond chaque scope? : </summary></br>
+
+
+
+</details>
