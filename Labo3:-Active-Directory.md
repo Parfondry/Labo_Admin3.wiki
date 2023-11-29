@@ -3,7 +3,7 @@
 <details>
 <summary>1. Création des "Organizational Units” (OU): </summary></br>
 
- Lancer le serveur manager dans la VM windows server puis aller dans "tools" et cliquer sur "Active Directory Users and Computers". (ADUC) 
+ - Lancer le serveur manager dans la VM windows server puis aller dans "tools" et cliquer sur "Active Directory Users and Computers". (ADUC) 
 
 [![Image](https://cdn.discordapp.com/attachments/1171106554657898517/1178715902666092694/image.png?ex=657727ba&is=6564b2ba&hm=11cc2e178dc1b273254fc4d51c8197f9451f014dc956d9bf6f2ebd3c2301641f&)
 
