@@ -16,6 +16,7 @@
 
 </details>
 
+<details>
 <summary>2. Création des groupes: </summary></br>
 
 Nous avons créer un utilisateur à notre nom dans l’OU utilisateurs, puis un groupe “étudiants”
@@ -28,6 +29,7 @@ dans l’OU groupes. Puis Nous avons ajouté notre utilisateur dans le groupe �
 
 </details>
 
+<details>
 <summary>3. Ajout de la VM client : </summary></br>
 
  On est retourné sur notre VM client windows -> on va dans les paramétres et on cherche Computer Names pour ajouter notre client au domaine.
@@ -42,7 +44,7 @@ dans l’OU groupes. Puis Nous avons ajouté notre utilisateur dans le groupe �
 
 # 2. Gestion de domaine : 
 
-</details>
+<details>
 
 <summary>3. Ajout de la VM client : </summary></br>
 
