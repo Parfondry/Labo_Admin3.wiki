@@ -77,3 +77,9 @@ dans l’OU groupes. Puis Nous avons ajouté notre utilisateur dans le groupe �
 
 # 3. Scripting : 
 
+<details>
+<summary></summary></br>
+
+[![Image]()
+
+</details>
