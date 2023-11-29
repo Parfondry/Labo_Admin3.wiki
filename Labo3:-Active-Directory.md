@@ -82,8 +82,48 @@ dans l’OU groupes. Puis Nous avons ajouté notre utilisateur dans le groupe �
 # 3. Scripting : 
 
 <details>
-<summary></summary></br>
+<summary>Les différents scripts pour l'active directory</summary></br>
 
-[![Image]()
+Les différents scripts sont dans le dossier 'Scripts' sur le disque et les fichiers csv qui sont utilisés sont dans le dossier 'Csv File'.
+Les données dans le sfichiers .csv doivent être séparé par des virgules 
+
+Fichier Powershell pour l'ajout de nouveaux utilisateurs dans l'AD.
+
+![Capture d’écran 2023-11-29 à 20 23 49](https://github.com/Parfondry/Labo_Admin3/assets/94972132/f3a95529-2932-42c6-9269-05b43221e01a)
+
+Le fichier csv doit être dans ce format et doit porter le nom de 'add.csv':
+
+![Capture d’écran 2023-11-29 à 20 26 33](https://github.com/Parfondry/Labo_Admin3/assets/94972132/8d845873-757a-40b3-9b81-f3ff215a7bfd)
+
+La première ligne est pour les différents champs, chaque nouvelle ligne représente un utilisateur à encoder. Les données doivent être séparée par des virgules et il ne doit pas y avoir d'espace.
+
+Fichier Powershell pour débloquer des comptes utilisateurs dans l'AD.
+
+![Capture d’écran 2023-11-29 à 20 24 35](https://github.com/Parfondry/Labo_Admin3/assets/94972132/d8371889-217e-4f01-8a7e-0a600a30cd4c)
+
+Le fichier csv doit être dans ce format et doit porter le nom de 'unlock.csv':
+
+![Capture d’écran 2023-11-29 à 20 27 09](https://github.com/Parfondry/Labo_Admin3/assets/94972132/f7e459f3-3ca1-490d-9a9b-a788dee0de33)
+
+Il y a un seul champ Name qui est le nom utilisateur du compte. Chaque nouvelle ligne permet de débloquer un utilisateur supplémentaire.
+
+Fichier Powershell pour modifier des comptes utilisateurs dans l'AD.
+
+![Capture d’écran 2023-11-29 à 20 24 21](https://github.com/Parfondry/Labo_Admin3/assets/94972132/6cee24b1-ffe0-4477-9b54-8dcfa2fc07ee)
+
+Le fichier csv doit être dans ce format et doit porter le nom de 'modify.csv':
+
+![Capture d’écran 2023-11-29 à 20 26 53](https://github.com/Parfondry/Labo_Admin3/assets/94972132/de340a97-d14b-4cac-8540-a0a199d13698)
+
+La première ligne représente les champs qui sont modifiables par défaut. Name représente le nom utilisateur du compte. Si on ne veut pas modifier un champ il suffit de le laisser vide, c'est à dire de ne rien écrire et de ne laisser aucun espace.
+
+### Automatisation
+
+Task Scheduler a été configuré pour lancer le script Powershell toutes les heures tous les jours avec les fichier 'add.csv'. Si il est vide rien de sera ajouté. Un utilisateur déjà présent sera simplement ignoré car les doublons ne sont pas autorisé.
+
+![Capture d’écran 2023-11-29 à 20 27 38](https://github.com/Parfondry/Labo_Admin3/assets/94972132/9b0a588c-7b0a-45c2-9d68-b9c9dbfadcbf)
+![Capture d’écran 2023-11-29 à 20 27 51](https://github.com/Parfondry/Labo_Admin3/assets/94972132/0f0ee4b9-99de-4252-80bb-9c364e3ae664)
+![Capture d’écran 2023-11-29 à 20 28 02](https://github.com/Parfondry/Labo_Admin3/assets/94972132/9009f60e-7837-4670-b150-ab8283490345)
+
 
 </details>
