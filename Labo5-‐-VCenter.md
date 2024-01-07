@@ -9,6 +9,7 @@ Hostname défini de l'hyperviseur
 ![labo5-3](https://github.com/Parfondry/Labo_Admin3/assets/64077936/16493b56-1526-4916-9157-26caca97bc6c)
 
 Switch Virtuel pour les vms
+
 Vmnic -> Interface physique de l'hôte esx
 ![labo5-4](https://github.com/Parfondry/Labo_Admin3/assets/64077936/a45e9310-f520-4654-8589-6d3c46022133)
 
@@ -36,13 +37,18 @@ Ajout d'un nouveau cluster
 ![labo5-12](https://github.com/Parfondry/Labo_Admin3/assets/64077936/ace47040-ad37-4f0c-a43b-af021fe81975)
 
 vSphere HA -> Service de haute disponibilté
+
 vSphere DRS Distributed Resource Scheduler -> Alloue les ressources des VMs pour optimiser les performances
 ![labo5-13](https://github.com/Parfondry/Labo_Admin3/assets/64077936/160e496d-7f23-4d41-abe5-064e37b720f8)
 ![labo5-14](https://github.com/Parfondry/Labo_Admin3/assets/64077936/11e646d7-b7b0-4391-b999-fc3cc08a1ac5)
 
 Ajout des 2 hôtes de notre groupe
 ![labo5-15](https://github.com/Parfondry/Labo_Admin3/assets/64077936/f714bdea-d45a-4215-8f7b-afb908624f91)
+
+Adaptateurs vmKernel
 ![labo5-16](https://github.com/Parfondry/Labo_Admin3/assets/64077936/0cc6a06f-7e04-4c20-a0ca-1970240cc5ad)
+
+Config vmKernel
 ![labo5-17](https://github.com/Parfondry/Labo_Admin3/assets/64077936/3535581a-b5f7-4e3f-82aa-0ecf788bbd07)
 ![labo5-18](https://github.com/Parfondry/Labo_Admin3/assets/64077936/24f296ab-8ca9-4011-bc1e-e0a9c81acecf)
 ![labo5-19](https://github.com/Parfondry/Labo_Admin3/assets/64077936/5b6eabea-9ec8-48d9-8701-b5b0f7e202e2)
